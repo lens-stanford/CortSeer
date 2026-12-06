@@ -1,0 +1,6 @@
+column,no_false_positive_ci
+T2-FLAIR full,"[84.2, 96.1]"
+T2-FLAIR common,"[82.9, 95.7]"
+T1,"[82.9, 95.7]"
+T1+T2-FLAIR,"[85.7, 98.6]"
+Union,"[70.0, 88.6]"

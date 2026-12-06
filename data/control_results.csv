@@ -1,0 +1,271 @@
+case,dataset,cortseer_t2flair_specific,cortseer_t1_specific,cortseer_t1t2flair_specific,cortseer_union_specific,meld_t1_specific,meld_t1t2flair_specific,meld_analysis
+Bonn_ctrl_00002,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00005,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00007,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00008,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00011,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00012,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00013,Bonn,0,0,1,0,1,0,head to head
+Bonn_ctrl_00017,Bonn,1,0,0,0,1,1,head to head
+Bonn_ctrl_00019,Bonn,1,1,0,0,0,1,head to head
+Bonn_ctrl_00021,Bonn,1,0,1,0,1,1,head to head
+Bonn_ctrl_00022,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00023,Bonn,0,0,0,0,0,0,head to head
+Bonn_ctrl_00025,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00026,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00028,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00029,Bonn,0,1,0,0,1,1,head to head
+Bonn_ctrl_00030,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00031,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00035,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00036,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00037,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00039,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00041,Bonn,1,1,1,1,0,1,head to head
+Bonn_ctrl_00042,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00045,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00046,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00049,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00051,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00052,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00054,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00056,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00057,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00067,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00069,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00070,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00075,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00079,Bonn,1,1,1,1,0,1,head to head
+Bonn_ctrl_00082,Bonn,1,1,1,1,0,1,head to head
+Bonn_ctrl_00084,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00085,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00086,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00088,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00093,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00094,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00096,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00102,Bonn,1,1,1,1,0,1,head to head
+Bonn_ctrl_00104,Bonn,1,1,1,1,0,1,head to head
+Bonn_ctrl_00106,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00110,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00111,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00113,Bonn,0,1,0,0,0,0,head to head
+Bonn_ctrl_00114,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00117,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00118,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00119,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00124,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00127,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00129,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00135,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00137,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00143,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00147,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00148,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00149,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00150,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00151,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00152,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00153,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00154,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00155,Bonn,0,1,0,0,1,1,head to head
+Bonn_ctrl_00156,Bonn,1,1,1,1,0,1,head to head
+Bonn_ctrl_00157,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00158,Bonn,1,1,1,1,0,1,head to head
+Bonn_ctrl_00159,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00160,Bonn,1,1,1,1,0,1,head to head
+Bonn_ctrl_00161,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00162,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00163,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00164,Bonn,1,1,1,1,0,0,head to head
+Bonn_ctrl_00165,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00166,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00167,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00168,Bonn,1,1,1,1,1,0,head to head
+Bonn_ctrl_00169,Bonn,1,1,1,1,1,1,head to head
+Bonn_ctrl_00170,Bonn,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4001,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4003,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4005,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4006,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4007,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4009,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4011,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4012,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4013,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4015,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4018,IDEAS,1,1,1,1,0,1,head to head
+IDEAS_ctrl_4019,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4020,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4023,IDEAS,0,1,1,0,1,0,head to head
+IDEAS_ctrl_4024,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4025,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4026,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4027,IDEAS,0,0,0,0,1,0,head to head
+IDEAS_ctrl_4028,IDEAS,1,0,1,0,1,0,head to head
+IDEAS_ctrl_4029,IDEAS,0,1,1,0,0,0,head to head
+IDEAS_ctrl_4030,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4034,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4035,IDEAS,1,0,1,0,0,0,head to head
+IDEAS_ctrl_4037,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4038,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4041,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4042,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4043,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4045,IDEAS,0,1,1,0,0,0,head to head
+IDEAS_ctrl_4046,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4047,IDEAS,0,0,0,0,1,1,head to head
+IDEAS_ctrl_4048,IDEAS,0,1,1,0,0,1,head to head
+IDEAS_ctrl_4051,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4052,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4053,IDEAS,0,1,0,0,1,0,head to head
+IDEAS_ctrl_4055,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4057,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4058,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4059,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4061,IDEAS,1,1,1,1,0,1,head to head
+IDEAS_ctrl_4062,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4063,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4064,IDEAS,1,1,1,1,0,1,head to head
+IDEAS_ctrl_4066,IDEAS,1,1,0,0,0,0,head to head
+IDEAS_ctrl_4067,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4069,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4073,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4074,IDEAS,1,1,1,1,0,1,head to head
+IDEAS_ctrl_4077,IDEAS,1,1,1,1,0,1,head to head
+IDEAS_ctrl_4078,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4079,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4080,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4082,IDEAS,1,1,0,0,1,1,head to head
+IDEAS_ctrl_4083,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4084,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4085,IDEAS,1,1,0,0,0,0,head to head
+IDEAS_ctrl_4087,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4088,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4089,IDEAS,1,1,1,1,0,1,head to head
+IDEAS_ctrl_4090,IDEAS,1,1,1,1,1,0,head to head
+IDEAS_ctrl_4091,IDEAS,0,1,0,0,0,0,head to head
+IDEAS_ctrl_4092,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4095,IDEAS,1,1,0,0,1,0,head to head
+IDEAS_ctrl_4096,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4097,IDEAS,1,1,1,1,0,0,head to head
+IDEAS_ctrl_4098,IDEAS,1,1,1,1,1,1,head to head
+IDEAS_ctrl_4099,IDEAS,1,1,1,1,0,1,head to head
+IDEAS_ctrl_4100,IDEAS,1,1,1,1,1,1,head to head
+LEMON_ctrl_010005,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010036,LEMON,1,1,1,1,,,
+LEMON_ctrl_010093,LEMON,1,1,1,1,,,
+LEMON_ctrl_010126,LEMON,1,1,0,0,0,0,reported apart
+LEMON_ctrl_010136,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010137,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010138,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010141,LEMON,1,1,1,1,0,1,reported apart
+LEMON_ctrl_010142,LEMON,1,1,1,1,0,1,reported apart
+LEMON_ctrl_010146,LEMON,1,1,1,1,,,
+LEMON_ctrl_010148,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010152,LEMON,0,0,0,0,,,
+LEMON_ctrl_010155,LEMON,1,1,1,1,,,
+LEMON_ctrl_010157,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010162,LEMON,0,1,1,0,1,0,reported apart
+LEMON_ctrl_010163,LEMON,1,1,1,1,1,0,reported apart
+LEMON_ctrl_010164,LEMON,1,1,1,1,,,
+LEMON_ctrl_010165,LEMON,1,1,1,1,,,
+LEMON_ctrl_010166,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010168,LEMON,1,1,1,1,,,
+LEMON_ctrl_010176,LEMON,0,1,1,0,0,0,reported apart
+LEMON_ctrl_010191,LEMON,1,1,1,1,,,
+LEMON_ctrl_010192,LEMON,1,1,1,1,1,,reported apart
+LEMON_ctrl_010193,LEMON,0,1,1,0,,,
+LEMON_ctrl_010194,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010195,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010196,LEMON,1,1,0,0,,,
+LEMON_ctrl_010200,LEMON,1,1,0,0,1,1,reported apart
+LEMON_ctrl_010201,LEMON,1,1,0,0,0,0,reported apart
+LEMON_ctrl_010203,LEMON,1,1,1,1,1,0,reported apart
+LEMON_ctrl_010204,LEMON,1,1,1,1,1,,reported apart
+LEMON_ctrl_010210,LEMON,1,1,1,1,1,,reported apart
+LEMON_ctrl_010213,LEMON,1,1,1,1,0,,reported apart
+LEMON_ctrl_010214,LEMON,1,1,0,0,1,1,reported apart
+LEMON_ctrl_010215,LEMON,1,1,1,1,,,
+LEMON_ctrl_010216,LEMON,1,1,1,1,1,0,reported apart
+LEMON_ctrl_010218,LEMON,1,1,1,1,1,0,reported apart
+LEMON_ctrl_010220,LEMON,1,1,1,1,1,0,reported apart
+LEMON_ctrl_010224,LEMON,0,1,1,0,,,
+LEMON_ctrl_010225,LEMON,1,1,1,1,,,
+LEMON_ctrl_010226,LEMON,1,1,1,1,0,1,reported apart
+LEMON_ctrl_010227,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010228,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010229,LEMON,1,1,1,1,,,
+LEMON_ctrl_010230,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010231,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010232,LEMON,1,1,1,1,,,
+LEMON_ctrl_010233,LEMON,1,1,1,1,,,
+LEMON_ctrl_010239,LEMON,1,1,1,1,1,0,reported apart
+LEMON_ctrl_010253,LEMON,1,1,1,1,0,,reported apart
+LEMON_ctrl_010254,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010255,LEMON,1,1,1,1,,,
+LEMON_ctrl_010256,LEMON,1,1,1,1,1,,reported apart
+LEMON_ctrl_010257,LEMON,1,1,1,1,0,1,reported apart
+LEMON_ctrl_010258,LEMON,1,1,1,1,,,
+LEMON_ctrl_010259,LEMON,1,1,1,1,,,
+LEMON_ctrl_010260,LEMON,1,1,1,1,1,0,reported apart
+LEMON_ctrl_010261,LEMON,1,1,0,0,1,1,reported apart
+LEMON_ctrl_010262,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010263,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010264,LEMON,1,1,0,0,,,
+LEMON_ctrl_010265,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010266,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010267,LEMON,1,1,1,1,,,
+LEMON_ctrl_010268,LEMON,1,1,1,1,,,
+LEMON_ctrl_010269,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010270,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010271,LEMON,1,1,1,1,1,1,reported apart
+LEMON_ctrl_010272,LEMON,0,0,0,0,,,
+LEMON_ctrl_010273,LEMON,0,1,1,0,0,0,reported apart
+LEMON_ctrl_010274,LEMON,1,1,1,1,,,
+LEMON_ctrl_010275,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010276,LEMON,1,1,1,1,,,
+LEMON_ctrl_010277,LEMON,1,1,1,1,,,
+LEMON_ctrl_010278,LEMON,1,1,1,1,,,
+LEMON_ctrl_010279,LEMON,1,1,1,1,,,
+LEMON_ctrl_010280,LEMON,0,1,1,0,,,
+LEMON_ctrl_010281,LEMON,0,1,0,0,,,
+LEMON_ctrl_010282,LEMON,0,1,1,0,,,
+LEMON_ctrl_010283,LEMON,1,0,1,0,,,
+LEMON_ctrl_010284,LEMON,1,1,1,1,,,
+LEMON_ctrl_010285,LEMON,1,0,1,0,,,
+LEMON_ctrl_010286,LEMON,0,1,1,0,,,
+LEMON_ctrl_010287,LEMON,0,1,1,0,,0,reported apart
+LEMON_ctrl_010288,LEMON,1,1,1,1,,,
+LEMON_ctrl_010289,LEMON,1,1,1,1,,0,reported apart
+LEMON_ctrl_010290,LEMON,1,1,0,0,,,
+LEMON_ctrl_010291,LEMON,0,1,1,0,,,
+LEMON_ctrl_010292,LEMON,1,1,1,1,,,
+LEMON_ctrl_010293,LEMON,1,1,1,1,,,
+LEMON_ctrl_010294,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010295,LEMON,1,1,1,1,,,
+LEMON_ctrl_010296,LEMON,0,1,0,0,0,0,reported apart
+LEMON_ctrl_010297,LEMON,1,1,1,1,0,0,reported apart
+LEMON_ctrl_010298,LEMON,1,0,1,0,,,
+LEMON_ctrl_010299,LEMON,1,1,1,1,,,
+LEMON_ctrl_010300,LEMON,1,1,1,1,0,,reported apart
+LEMON_ctrl_010301,LEMON,1,1,1,1,,,
+LEMON_ctrl_010302,LEMON,1,1,1,1,,,
+LEMON_ctrl_010303,LEMON,1,1,1,1,1,,reported apart
+LEMON_ctrl_010304,LEMON,1,1,1,1,0,,reported apart
+LEMON_ctrl_010305,LEMON,1,1,1,1,1,,reported apart
+LEMON_ctrl_010306,LEMON,1,0,1,0,1,,reported apart
+LEMON_ctrl_010307,LEMON,1,1,1,1,,,
+LEMON_ctrl_010308,LEMON,1,1,1,1,1,,reported apart
+LEMON_ctrl_010309,LEMON,1,1,0,0,,,
+LEMON_ctrl_010310,LEMON,1,1,1,1,0,,reported apart
+LEMON_ctrl_010311,LEMON,1,1,0,0,1,,reported apart
+LEMON_ctrl_010312,LEMON,1,1,1,1,,,
+LEMON_ctrl_010313,LEMON,1,1,1,1,1,,reported apart
+LEMON_ctrl_010314,LEMON,1,1,1,1,,,
+LEMON_ctrl_010315,LEMON,1,1,1,1,,,
+LEMON_ctrl_010316,LEMON,1,1,1,1,,,
+LEMON_ctrl_010317,LEMON,1,1,1,1,,,
+LEMON_ctrl_010318,LEMON,1,1,1,1,,,
+LEMON_ctrl_010319,LEMON,1,1,1,1,,,
+LEMON_ctrl_010320,LEMON,1,1,1,1,,,

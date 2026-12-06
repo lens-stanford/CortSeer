@@ -1,0 +1,4 @@
+model,lesions,missed,detected,missed_volume,detected_volume,p_mann_whitney,p_text
+FLAIR-only,324,40,284,"1.69 mL (IQR, 0.92–2.90)","4.08 mL (IQR, 2.18–8.10)",3.4750213710604298e-06,<.001
+T1+FLAIR,306,48,258,"1.65 mL (IQR, 0.89–4.35)","3.96 mL (IQR, 2.19–7.47)",9.049782162447314e-05,<.001
+T1-only,306,72,234,"1.66 mL (IQR, 0.85–3.45)","4.43 mL (IQR, 2.41–8.47)",3.2712541775667057e-10,<.001

@@ -1,0 +1,4 @@
+meld_input,batches,median_hours,q1_hours,q3_hours
+T1,23,0.57,0.477,0.794
+T1+T2-FLAIR,8,1.313,0.639,1.718
+all inputs,31,0.609,0.497,1.459

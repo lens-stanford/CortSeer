@@ -1,0 +1,253 @@
+case,dataset,sex,age_at_scan,age_low,age_high,age_midpoint,pediatric_definite,pediatric_possible,field_strength_t,vendor,t1_3d_available,n_lesions,reference_standard,specimen_available,histopathology_diagnostic,all_lesions_fcd,cv_fold_t2flair,cv_fold_t1,cv_fold_t1flair
+Bonn_sub-00001,Bonn,M,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,1,3,3,3
+Bonn_sub-00003,Bonn,M,51-55,51.0,55.0,53.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,2,2,2
+Bonn_sub-00004,Bonn,M,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,2,2,2
+Bonn_sub-00006,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Histopathology,1,1,1,3,3,3
+Bonn_sub-00010,Bonn,M,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,2,2,2
+Bonn_sub-00014,Bonn,M,31-35,31.0,35.0,33.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,4,4,4
+Bonn_sub-00015,Bonn,F,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,3,3,3
+Bonn_sub-00016,Bonn,M,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,3,3,3
+Bonn_sub-00020,Bonn,M,11-15,11.0,15.0,13.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,1,3,2,2
+Bonn_sub-00024,Bonn,M,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,1,1,1
+Bonn_sub-00032,Bonn,M,56-60,56.0,60.0,58.0,0,0,3.0,Siemens,1,2,Histopathology,1,1,0,0,0,0
+Bonn_sub-00033,Bonn,M,31-35,31.0,35.0,33.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,0,0,0
+Bonn_sub-00034,Bonn,M,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,1,4,4,4
+Bonn_sub-00038,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Radiological only,0,0,1,2,2,2
+Bonn_sub-00040,Bonn,F,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,1,1,1
+Bonn_sub-00043,Bonn,F,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,1,1,1
+Bonn_sub-00044,Bonn,M,11-15,11.0,15.0,13.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,0,0,0
+Bonn_sub-00047,Bonn,M,31-35,31.0,35.0,33.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,1,1,1
+Bonn_sub-00048,Bonn,M,31-35,31.0,35.0,33.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,0,0,0
+Bonn_sub-00050,Bonn,M,41-45,41.0,45.0,43.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,1,1,1
+Bonn_sub-00055,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Histopathology,1,1,1,0,0,0
+Bonn_sub-00058,Bonn,M,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,3,3,3
+Bonn_sub-00059,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Radiological only,0,0,1,4,3,3
+Bonn_sub-00060,Bonn,F,61-65,61.0,65.0,63.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,4,4,4
+Bonn_sub-00061,Bonn,F,36-40,36.0,40.0,38.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,2,2,2
+Bonn_sub-00062,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Histopathology,1,1,1,2,2,2
+Bonn_sub-00063,Bonn,M,51-55,51.0,55.0,53.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,2,2,2
+Bonn_sub-00064,Bonn,F,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,1,1,1
+Bonn_sub-00065,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Radiological only,0,0,1,2,2,2
+Bonn_sub-00066,Bonn,F,36-40,36.0,40.0,38.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,4,4,4
+Bonn_sub-00068,Bonn,F,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,1,0,0,0
+Bonn_sub-00071,Bonn,F,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Histopathology,1,1,1,2,1,1
+Bonn_sub-00072,Bonn,F,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,3,3,3
+Bonn_sub-00073,Bonn,F,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,0,0,0
+Bonn_sub-00076,Bonn,M,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,4,4,4
+Bonn_sub-00077,Bonn,F,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,2,Histopathology,1,1,0,0,0,0
+Bonn_sub-00078,Bonn,F,41-45,41.0,45.0,43.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,4,4,4
+Bonn_sub-00080,Bonn,F,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,1,3,3,3
+Bonn_sub-00081,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Radiological only,0,0,1,4,4,4
+Bonn_sub-00083,Bonn,M,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,1,1,1
+Bonn_sub-00087,Bonn,F,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,0,0,0
+Bonn_sub-00089,Bonn,F,51-55,51.0,55.0,53.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,4,3,3
+Bonn_sub-00090,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Radiological only,0,0,1,2,1,1
+Bonn_sub-00091,Bonn,F,11-15,11.0,15.0,13.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,4,4,4
+Bonn_sub-00092,Bonn,M,41-45,41.0,45.0,43.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,1,1,1
+Bonn_sub-00095,Bonn,M,36-40,36.0,40.0,38.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,3,3,3
+Bonn_sub-00097,Bonn,F,46-50,46.0,50.0,48.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,4,3,3
+Bonn_sub-00098,Bonn,F,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Radiological only,0,0,1,0,0,0
+Bonn_sub-00099,Bonn,F,31-35,31.0,35.0,33.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,2,1,1
+Bonn_sub-00101,Bonn,F,56-60,56.0,60.0,58.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,1,1,1
+Bonn_sub-00103,Bonn,F,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Radiological only,0,0,1,0,1,1
+Bonn_sub-00105,Bonn,M,51-55,51.0,55.0,53.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,2,2,2
+Bonn_sub-00107,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Histopathology,1,1,1,0,0,0
+Bonn_sub-00108,Bonn,M,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,1,4,4
+Bonn_sub-00109,Bonn,F,36-40,36.0,40.0,38.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,0,0,0
+Bonn_sub-00115,Bonn,F,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,0,0,0
+Bonn_sub-00116,Bonn,M,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,2,1,1
+Bonn_sub-00122,Bonn,M,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,1,0,0,0
+Bonn_sub-00123,Bonn,F,11-15,11.0,15.0,13.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,3,3,3
+Bonn_sub-00125,Bonn,F,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,4,4,4
+Bonn_sub-00126,Bonn,M,56-60,56.0,60.0,58.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,3,3,3
+Bonn_sub-00128,Bonn,F,46-50,46.0,50.0,48.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,2,2,2
+Bonn_sub-00131,Bonn,F,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Histopathology,1,1,1,4,3,3
+Bonn_sub-00132,Bonn,M,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,3,3,3
+Bonn_sub-00133,Bonn,F,31-35,31.0,35.0,33.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,4,4,4
+Bonn_sub-00134,Bonn,F,31-35,31.0,35.0,33.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,3,3,3
+Bonn_sub-00136,Bonn,M,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Histopathology,1,1,1,2,1,1
+Bonn_sub-00138,Bonn,M,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,0,1,1
+Bonn_sub-00139,Bonn,F,26-30,26.0,30.0,28.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,1,0,0
+Bonn_sub-00140,Bonn,M,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Histopathology,1,1,1,3,3,3
+Bonn_sub-00141,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Histopathology,1,1,1,1,1,1
+Bonn_sub-00142,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Radiological only,0,0,1,1,0,0
+Bonn_sub-00144,Bonn,M,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Histopathology,1,1,1,4,4,4
+Bonn_sub-00145,Bonn,F,16-20,16.0,20.0,18.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,1,0,0,0
+Bonn_sub-00146,Bonn,F,21-25,21.0,25.0,23.0,0,1,3.0,Siemens,1,1,Radiological only,0,0,1,4,4,4
+IDEAS_FCD_116,IDEAS,M,25-29,25.0,29.0,27.0,0,0,3.0,GE,1,1,Histopathology,1,1,1,0,4,4
+IDEAS_FCD_172,IDEAS,F,20-24,20.0,24.0,22.0,0,1,3.0,GE,1,1,Histopathology,1,1,1,4,4,4
+IDEAS_FCD_304,IDEAS,F,25-29,25.0,29.0,27.0,0,0,3.0,GE,1,1,Histopathology,1,1,1,4,4,4
+IDEAS_FCD_383,IDEAS,M,20-24,20.0,24.0,22.0,0,1,3.0,GE,1,1,Histopathology,1,1,1,2,2,2
+IDEAS_FCD_411,IDEAS,F,45-49,45.0,49.0,47.0,0,0,3.0,GE,1,1,Histopathology,1,1,1,2,2,2
+IDEAS_FCD_83,IDEAS,M,30-34,30.0,34.0,32.0,0,0,3.0,GE,1,1,Histopathology,1,1,1,4,4,4
+IDEAS_FCD_86,IDEAS,M,20-24,20.0,24.0,22.0,0,1,3.0,GE,1,1,Histopathology,1,1,1,4,4,4
+IDEAS_subtle_119,IDEAS,M,15-20,15.0,20.0,17.5,1,1,3.0,GE,1,1,Histopathology,1,1,0,4,3,3
+IDEAS_subtle_122,IDEAS,F,55-59,55.0,59.0,57.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,4,4,4
+IDEAS_subtle_134,IDEAS,M,25-29,25.0,29.0,27.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,2,2,2
+IDEAS_subtle_141,IDEAS,M,30-34,30.0,34.0,32.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,0,0,0
+IDEAS_subtle_169,IDEAS,M,40-44,40.0,44.0,42.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,2,2,2
+IDEAS_subtle_170,IDEAS,M,45-49,45.0,49.0,47.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,0,0,0
+IDEAS_subtle_182,IDEAS,F,25-29,25.0,29.0,27.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,4,4,4
+IDEAS_subtle_192,IDEAS,M,20-24,20.0,24.0,22.0,0,1,3.0,GE,1,1,Histopathology,1,1,0,1,0,0
+IDEAS_subtle_230,IDEAS,M,25-29,25.0,29.0,27.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,3,2,2
+IDEAS_subtle_234,IDEAS,F,45-49,45.0,49.0,47.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,4,4,4
+IDEAS_subtle_257,IDEAS,F,20-24,20.0,24.0,22.0,0,1,3.0,GE,1,1,Histopathology,1,1,0,2,2,2
+IDEAS_subtle_306,IDEAS,F,45-49,45.0,49.0,47.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,2,2,2
+IDEAS_subtle_312,IDEAS,M,55-59,55.0,59.0,57.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,2,2,2
+IDEAS_subtle_335,IDEAS,M,25-29,25.0,29.0,27.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,2,1,1
+IDEAS_subtle_369,IDEAS,F,35-39,35.0,39.0,37.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,2,2,2
+IDEAS_subtle_395,IDEAS,F,25-29,25.0,29.0,27.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,1,1,1
+IDEAS_subtle_414,IDEAS,M,20-24,20.0,24.0,22.0,0,1,3.0,GE,1,2,Histopathology,1,1,0,2,2,2
+IDEAS_subtle_424,IDEAS,M,30-34,30.0,34.0,32.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,0,1,1
+IDEAS_subtle_431,IDEAS,M,35-39,35.0,39.0,37.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,0,0,0
+IDEAS_subtle_439,IDEAS,M,30-34,30.0,34.0,32.0,0,0,3.0,GE,1,3,Histopathology,1,1,0,1,0,0
+IDEAS_subtle_44,IDEAS,F,35-39,35.0,39.0,37.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,3,3,3
+IDEAS_subtle_440,IDEAS,F,50-54,50.0,54.0,52.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,0,0,0
+IDEAS_subtle_443,IDEAS,M,20-24,20.0,24.0,22.0,0,1,3.0,GE,1,1,Histopathology,1,1,0,2,2,2
+IDEAS_subtle_81,IDEAS,M,30-34,30.0,34.0,32.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,4,4,4
+MR-RATE_subtle-00003,MR-RATE,M,35,35.0,35.0,35.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,0,1,1
+MR-RATE_subtle-00005,MR-RATE,M,23,23.0,23.0,23.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,4,4,4
+MR-RATE_subtle-00007,MR-RATE,M,48,48.0,48.0,48.0,0,0,3.0,Philips,1,2,Radiological only,0,0,0,4,4,4
+MR-RATE_subtle-00012,MR-RATE,M,13,13.0,13.0,13.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,0,2,2,2
+MR-RATE_subtle-00020,MR-RATE,M,62,62.0,62.0,62.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,1,1,1
+MR-RATE_subtle-00024,MR-RATE,F,26,26.0,26.0,26.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,3,2,2
+MR-RATE_subtle-00026,MR-RATE,F,33,33.0,33.0,33.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,1,0,0
+MR-RATE_subtle-00028,MR-RATE,M,48,48.0,48.0,48.0,0,0,1.5,Siemens,1,2,Radiological only,0,0,0,0,0,0
+MR-RATE_subtle-00029,MR-RATE,M,49,49.0,49.0,49.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,3,3,3
+MR-RATE_subtle-00030,MR-RATE,F,17,17.0,17.0,17.0,1,1,3.0,Philips,1,1,Radiological only,0,0,1,1,4,4
+MR-RATE_subtle-00032,MR-RATE,M,18,18.0,18.0,18.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,3,3,3
+MR-RATE_subtle-00033,MR-RATE,F,26,26.0,26.0,26.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,2,0,0
+MR-RATE_subtle-00034,MR-RATE,M,18,18.0,18.0,18.0,1,1,3.0,Philips,1,1,Radiological only,0,0,1,4,4,4
+MR-RATE_subtle-00036,MR-RATE,M,56,56.0,56.0,56.0,0,0,1.5,Philips,1,1,Radiological only,0,0,0,4,4,4
+MR-RATE_subtle-00039,MR-RATE,F,18,18.0,18.0,18.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,0,0,0
+MR-RATE_subtle-00040,MR-RATE,M,69,69.0,69.0,69.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,3,3,3
+MR-RATE_subtle-00041,MR-RATE,F,38,38.0,38.0,38.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,2,0,0
+MR-RATE_subtle-00047,MR-RATE,F,27,27.0,27.0,27.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,3,3,3
+MR-RATE_subtle-00049,MR-RATE,M,52,52.0,52.0,52.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,4,4,4
+MR-RATE_subtle-00052,MR-RATE,F,38,38.0,38.0,38.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,3,3,3
+MR-RATE_subtle-00053,MR-RATE,F,20,20.0,20.0,20.0,1,1,1.5,Siemens,1,1,Radiological only,0,0,0,2,2,2
+MR-RATE_subtle-00058,MR-RATE,M,19,19.0,19.0,19.0,1,1,1.5,Siemens,1,1,Radiological only,0,0,0,0,1,1
+MR-RATE_subtle-00062,MR-RATE,M,38,38.0,38.0,38.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,0,1,1
+MR-RATE_subtle-00063,MR-RATE,M,20,20.0,20.0,20.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,4,4,4
+MR-RATE_subtle-00064,MR-RATE,F,15,15.0,15.0,15.0,1,1,3.0,Philips,1,2,Radiological only,0,0,0,0,2,2
+MR-RATE_subtle-00070,MR-RATE,M,21,21.0,21.0,21.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,0,2,2,2
+MR-RATE_subtle-00071,MR-RATE,F,17,17.0,17.0,17.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,0,0,0
+MR-RATE_subtle-00076,MR-RATE,M,43,43.0,43.0,43.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,4,4,4
+MR-RATE_subtle-00078,MR-RATE,M,34,34.0,34.0,34.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,1,2,2
+MR-RATE_subtle-00079,MR-RATE,F,37,37.0,37.0,37.0,0,0,1.5,Philips,1,1,Radiological only,0,0,1,2,2,2
+MR-RATE_subtle-00081,MR-RATE,M,37,37.0,37.0,37.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,3,2,2
+MR-RATE_subtle-00083,MR-RATE,F,34,34.0,34.0,34.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,3,3,3
+MR-RATE_subtle-00085,MR-RATE,M,13,13.0,13.0,13.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,4,4,4
+MR-RATE_subtle-00087,MR-RATE,F,29,29.0,29.0,29.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,2,0,0
+MR-RATE_subtle-00091,MR-RATE,F,20,20.0,20.0,20.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,1,1,1
+MR-RATE_subtle-00097,MR-RATE,F,21,21.0,21.0,21.0,1,1,1.5,Philips,1,1,Radiological only,0,0,0,0,0,0
+MR-RATE_subtle-00098,MR-RATE,M,25,25.0,25.0,25.0,0,0,3.0,Philips,1,1,Radiological only,0,0,1,4,4,4
+MR-RATE_subtle-00104,MR-RATE,F,15,15.0,15.0,15.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,0,4,4,4
+MR-RATE_subtle-00108,MR-RATE,F,49,49.0,49.0,49.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,0,2,2
+MR-RATE_subtle-00109,MR-RATE,M,37,37.0,37.0,37.0,0,0,1.5,Philips,1,1,Radiological only,0,0,0,1,1,1
+MR-RATE_subtle-00111,MR-RATE,M,33,33.0,33.0,33.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,4,3,3
+MR-RATE_subtle-00117,MR-RATE,M,31,31.0,31.0,31.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,0,2,2
+MR-RATE_subtle-00123,MR-RATE,F,19,19.0,19.0,19.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,0,0,0
+MR-RATE_subtle-00127,MR-RATE,M,46,46.0,46.0,46.0,0,0,3.0,Philips,1,1,Radiological only,0,0,1,3,3,3
+MR-RATE_subtle-00132,MR-RATE,F,23,23.0,23.0,23.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,1,2,2
+MR-RATE_subtle-00140,MR-RATE,F,13,13.0,13.0,13.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,0,0,0
+MR-RATE_subtle-00145,MR-RATE,F,47,47.0,47.0,47.0,0,0,1.5,Philips,0,1,Radiological only,0,0,0,1,,
+MR-RATE_subtle-00149,MR-RATE,M,27,27.0,27.0,27.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,3,1,1
+MR-RATE_subtle-00150,MR-RATE,F,18,18.0,18.0,18.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,3,3,3
+MR-RATE_subtle-00152,MR-RATE,M,23,23.0,23.0,23.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,4,3,3
+MR-RATE_subtle-00155,MR-RATE,M,23,23.0,23.0,23.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,1,4,4
+MR-RATE_subtle-00157,MR-RATE,F,47,47.0,47.0,47.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,2,0,0
+MR-RATE_subtle-00165,MR-RATE,F,14,14.0,14.0,14.0,1,1,1.5,Philips,1,1,Radiological only,0,0,0,3,0,0
+MR-RATE_subtle-00167,MR-RATE,F,19,19.0,19.0,19.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,1,3,3
+MR-RATE_subtle-00169,MR-RATE,F,31,31.0,31.0,31.0,0,0,3.0,Philips,0,1,Radiological only,0,0,0,2,,
+MR-RATE_subtle-00170,MR-RATE,F,38,38.0,38.0,38.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,0,0,0
+MR-RATE_subtle-00171,MR-RATE,M,41,41.0,41.0,41.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,1,0,0
+MR-RATE_subtle-00173,MR-RATE,M,30,30.0,30.0,30.0,0,0,3.0,Philips,1,1,Radiological only,0,0,1,2,1,1
+MR-RATE_subtle-00174,MR-RATE,F,60,60.0,60.0,60.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,1,2,2
+MR-RATE_subtle-00175,MR-RATE,F,38,38.0,38.0,38.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,0,2,2
+MR-RATE_subtle-00176,MR-RATE,M,24,24.0,24.0,24.0,0,0,3.0,Philips,1,1,Radiological only,0,0,1,4,1,1
+MR-RATE_subtle-00180,MR-RATE,F,40,40.0,40.0,40.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,2,2,2
+MR-RATE_subtle-00181,MR-RATE,F,44,44.0,44.0,44.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,0,4,4
+MR-RATE_subtle-00185,MR-RATE,M,61,61.0,61.0,61.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,1,0,0
+MR-RATE_subtle-00186,MR-RATE,M,34,34.0,34.0,34.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,1,1,1
+MR-RATE_subtle-00204,MR-RATE,F,40,40.0,40.0,40.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,3,1,1
+MR-RATE_subtle-00205,MR-RATE,F,39,39.0,39.0,39.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,3,1,1
+MR-RATE_subtle-00209,MR-RATE,M,14,14.0,14.0,14.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,1,3,3
+MR-RATE_subtle-00211,MR-RATE,F,24,24.0,24.0,24.0,0,0,3.0,Philips,1,1,Radiological only,0,0,1,1,3,3
+MR-RATE_subtle-00212,MR-RATE,M,29,29.0,29.0,29.0,0,0,1.5,Philips,1,1,Radiological only,0,0,0,0,0,0
+MR-RATE_subtle-00214,MR-RATE,F,20,20.0,20.0,20.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,2,1,1
+MR-RATE_subtle-00220,MR-RATE,F,56,56.0,56.0,56.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,3,1,1
+MR-RATE_subtle-00225,MR-RATE,F,19,19.0,19.0,19.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,0,4,1,1
+MR-RATE_subtle-00228,MR-RATE,M,30,30.0,30.0,30.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,1,1,3,3
+MR-RATE_subtle-00229,MR-RATE,M,38,38.0,38.0,38.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,2,3,3
+MR-RATE_subtle-00230,MR-RATE,M,14,14.0,14.0,14.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,1,0,2,2
+MR-RATE_subtle-00231,MR-RATE,F,36,36.0,36.0,36.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,2,2,2
+MR-RATE_subtle-00232,MR-RATE,F,39,39.0,39.0,39.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,0,2,2
+MR-RATE_subtle-00236,MR-RATE,M,30,30.0,30.0,30.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,2,2,2
+MR-RATE_subtle-00237,MR-RATE,M,22,22.0,22.0,22.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,4,1,1
+MR-RATE_subtle-00238,MR-RATE,M,20,20.0,20.0,20.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,0,0,0
+MR-RATE_subtle-00240,MR-RATE,F,39,39.0,39.0,39.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,2,3,3
+MR-RATE_subtle-00244,MR-RATE,F,25,25.0,25.0,25.0,0,0,1.5,Philips,1,1,Radiological only,0,0,0,0,0,0
+MR-RATE_subtle-00248,MR-RATE,M,26,26.0,26.0,26.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,4,3,3
+MR-RATE_subtle-00249,MR-RATE,F,36,36.0,36.0,36.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,3,1,1
+MR-RATE_subtle-00253,MR-RATE,M,19,19.0,19.0,19.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,0,4,4
+MR-RATE_subtle-00255,MR-RATE,M,19,19.0,19.0,19.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,0,3,3,3
+MR-RATE_subtle-00257,MR-RATE,M,23,23.0,23.0,23.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,1,2,2
+MR-RATE_subtle-00260,MR-RATE,M,14,14.0,14.0,14.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,3,3,3
+MR-RATE_subtle-00263,MR-RATE,F,24,24.0,24.0,24.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,0,2,2
+MR-RATE_subtle-00266,MR-RATE,F,16,16.0,16.0,16.0,1,1,1.5,Philips,1,1,Radiological only,0,0,1,2,3,3
+MR-RATE_subtle-00269,MR-RATE,F,35,35.0,35.0,35.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,2,3,3
+MR-RATE_subtle-00274,MR-RATE,F,35,35.0,35.0,35.0,0,0,3.0,Philips,0,1,Radiological only,0,0,0,1,,
+MR-RATE_subtle-00275,MR-RATE,M,25,25.0,25.0,25.0,0,0,1.5,Philips,1,1,Radiological only,0,0,1,3,1,1
+MR-RATE_subtle-00281,MR-RATE,M,15,15.0,15.0,15.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,3,2,2
+MR-RATE_subtle-00286,MR-RATE,M,55,55.0,55.0,55.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,1,4,1,1
+MR-RATE_subtle-00290,MR-RATE,F,24,24.0,24.0,24.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,1,3,3
+MR-RATE_subtle-00293,MR-RATE,F,26,26.0,26.0,26.0,0,0,3.0,Philips,1,1,Radiological only,0,0,1,3,0,0
+MR-RATE_subtle-00295,MR-RATE,F,43,43.0,43.0,43.0,0,0,3.0,Philips,1,1,Radiological only,0,0,1,1,4,4
+MR-RATE_subtle-00296,MR-RATE,F,18,18.0,18.0,18.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,2,2,2
+MR-RATE_subtle-00297,MR-RATE,M,48,48.0,48.0,48.0,0,0,1.5,Philips,1,1,Radiological only,0,0,0,2,0,0
+MR-RATE_subtle-00301,MR-RATE,F,13,13.0,13.0,13.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,0,0,3,3
+MR-RATE_subtle-00302,MR-RATE,F,25,25.0,25.0,25.0,0,0,3.0,Philips,1,1,Radiological only,0,0,1,4,1,1
+MR-RATE_subtle-00315,MR-RATE,F,30,30.0,30.0,30.0,0,0,3.0,Philips,1,2,Radiological only,0,0,0,3,2,2
+MR-RATE_subtle-00320,MR-RATE,F,43,43.0,43.0,43.0,0,0,1.5,Philips,1,1,Radiological only,0,0,0,4,1,1
+MR-RATE_subtle-00321,MR-RATE,M,40,40.0,40.0,40.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,2,4,4
+MR-RATE_subtle-00322,MR-RATE,M,69,69.0,69.0,69.0,0,0,1.5,Siemens,1,1,Radiological only,0,0,0,3,0,0
+MR-RATE_subtle-00323,MR-RATE,F,32,32.0,32.0,32.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,1,4,4
+MR-RATE_subtle-00324,MR-RATE,M,34,34.0,34.0,34.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,2,2,2
+MR-RATE_subtle-00325,MR-RATE,F,16,16.0,16.0,16.0,1,1,3.0,Philips,1,1,Radiological only,0,0,0,1,1,1
+MR-RATE_subtle-00326,MR-RATE,M,33,33.0,33.0,33.0,0,0,3.0,Philips,1,1,Radiological only,0,0,1,3,1,1
+MR-RATE_subtle-00329,MR-RATE,F,46,46.0,46.0,46.0,0,0,3.0,Philips,1,1,Radiological only,0,0,1,3,0,0
+MR-RATE_subtle-00331,MR-RATE,M,52,52.0,52.0,52.0,0,0,1.5,Siemens,1,2,Radiological only,0,0,1,3,0,0
+MR-RATE_subtle-00332,MR-RATE,F,24,24.0,24.0,24.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,2,0,0
+MR-RATE_subtle-00337,MR-RATE,M,35,35.0,35.0,35.0,0,0,3.0,Siemens,1,1,Radiological only,0,0,0,2,1,1
+MR-RATE_subtle-00338,MR-RATE,F,18,18.0,18.0,18.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,1,0,0,0
+MR-RATE_subtle-00344,MR-RATE,F,18,18.0,18.0,18.0,1,1,3.0,Siemens,1,1,Radiological only,0,0,0,0,2,2
+MR-RATE_subtle-00348,MR-RATE,M,63,63.0,63.0,63.0,0,0,1.5,Philips,1,1,Radiological only,0,0,0,1,0,0
+MR-RATE_subtle-00350,MR-RATE,F,38,38.0,38.0,38.0,0,0,3.0,Philips,1,1,Radiological only,0,0,0,4,3,3
+UCSF-PDGM-0091,UCSF-PDGM,M,79,79.0,79.0,79.0,0,0,3.0,GE,0,1,Histopathology,1,1,0,0,,
+UCSF-PDGM-0102,UCSF-PDGM,M,45,45.0,45.0,45.0,0,0,3.0,GE,0,1,Histopathology,1,1,0,2,,
+UCSF-PDGM-0149,UCSF-PDGM,M,66,66.0,66.0,66.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,0,1,1
+UCSF-PDGM-0203,UCSF-PDGM,M,81,81.0,81.0,81.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,2,4,4
+UCSF-PDGM-0236,UCSF-PDGM,F,35,35.0,35.0,35.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,0,0,0
+UCSF-PDGM-0239,UCSF-PDGM,M,57,57.0,57.0,57.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,3,2,2
+UCSF-PDGM-0240,UCSF-PDGM,F,26,26.0,26.0,26.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,1,3,3
+UCSF-PDGM-0247,UCSF-PDGM,M,26,26.0,26.0,26.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,3,1,1
+UCSF-PDGM-0255,UCSF-PDGM,F,40,40.0,40.0,40.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,3,3,3
+UCSF-PDGM-0260,UCSF-PDGM,F,56,56.0,56.0,56.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,1,0,0
+UCSF-PDGM-0269,UCSF-PDGM,M,48,48.0,48.0,48.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,2,0,0
+UCSF-PDGM-0277,UCSF-PDGM,F,75,75.0,75.0,75.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,3,1,1
+UCSF-PDGM-0304,UCSF-PDGM,M,52,52.0,52.0,52.0,0,0,3.0,GE,0,1,Histopathology,1,1,0,4,,
+UCSF-PDGM-0305,UCSF-PDGM,F,36,36.0,36.0,36.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,3,4,4
+UCSF-PDGM-0307,UCSF-PDGM,M,31,31.0,31.0,31.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,1,3,3
+UCSF-PDGM-0312,UCSF-PDGM,F,75,75.0,75.0,75.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,3,2,2
+UCSF-PDGM-0320,UCSF-PDGM,F,54,54.0,54.0,54.0,0,0,3.0,GE,1,2,Histopathology,1,1,0,1,4,4
+UCSF-PDGM-0341,UCSF-PDGM,F,57,57.0,57.0,57.0,0,0,3.0,GE,0,1,Histopathology,1,1,0,2,,
+UCSF-PDGM-0342,UCSF-PDGM,F,66,66.0,66.0,66.0,0,0,3.0,GE,0,3,Histopathology,1,1,0,0,,
+UCSF-PDGM-0345,UCSF-PDGM,F,46,46.0,46.0,46.0,0,0,3.0,GE,0,1,Histopathology,1,1,0,0,,
+UCSF-PDGM-0378,UCSF-PDGM,F,31,31.0,31.0,31.0,0,0,3.0,GE,0,1,Histopathology,1,1,0,3,,
+UCSF-PDGM-0388,UCSF-PDGM,M,62,62.0,62.0,62.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,3,4,4
+UCSF-PDGM-0443,UCSF-PDGM,F,47,47.0,47.0,47.0,0,0,3.0,GE,0,2,Histopathology,1,1,0,1,,
+UCSF-PDGM-0476,UCSF-PDGM,F,22,22.0,22.0,22.0,0,0,3.0,GE,0,1,Histopathology,1,1,0,4,,
+UCSF-PDGM-0477,UCSF-PDGM,F,69,69.0,69.0,69.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,4,4,4
+UCSF-PDGM-0486,UCSF-PDGM,F,54,54.0,54.0,54.0,0,0,3.0,GE,0,3,Histopathology,1,1,0,1,,
+UCSF-PDGM-0495,UCSF-PDGM,M,71,71.0,71.0,71.0,0,0,3.0,GE,1,1,Histopathology,1,1,0,0,2,2

@@ -1,0 +1,7 @@
+step,n
+patients with every lesion FCD,45
+"excluded, age < 4 y",9
+"excluded, no 3D T1-weighted acquisition",4
+"excluded, age bin straddles 4 y or unknown: none",0
+eligible,32
+eligible without MELD Graph T1 / T1+T2-FLAIR output,0 / 0

@@ -1,0 +1,3 @@
+group,patients,CortSeer T2-FLAIR (CortSeer only),CortSeer T1,MELD Graph T1,"P, T1",CortSeer T1+T2-FLAIR,MELD Graph T1+T2-FLAIR,"P, T1+T2-FLAIR"
+Pediatric,11,7,6,5,P > .99,7,5,P = .50
+Adult,21,17,15,13,P = .63,18,13,P = .06

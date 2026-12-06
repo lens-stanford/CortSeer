@@ -1,0 +1,14 @@
+method,metric,unit,n,median,q1,q3,min,max,note
+MELD Graph T1,total pipeline time per run,hours,171,2.5114,2.3905,2.7502,1.8559,7.0802,171 runs in 171 of 172 cohort controls
+MELD Graph T1,FreeSurfer reconstruction per run,hours,171,2.388,2.2765,2.5605,1.767,4.115,
+MELD Graph T1,post-reconstruction time per run,minutes,171,5.5806,5.1167,6.2222,3.8028,272.6544,
+MELD Graph T1,concurrent reconstructions at run midpoint,runs,171,6,6.0,6.0,1,6,
+MELD Graph T1,controls without a time,controls,1,,,,,,recon-all.done incomplete (reconstruction did not finish): 1
+MELD Graph T1+T2-FLAIR,total pipeline time per run,hours,75,2.6388,2.4943,2.8718,2.1948,3.5263,75 runs in 75 of 172 cohort controls
+MELD Graph T1+T2-FLAIR,FreeSurfer reconstruction per run,hours,75,2.508,2.3665,2.689,2.084,3.124,
+MELD Graph T1+T2-FLAIR,post-reconstruction time per run,minutes,75,6.7622,6.6456,7.1989,5.9917,24.1364,
+MELD Graph T1+T2-FLAIR,concurrent reconstructions at run midpoint,runs,75,6,6.0,6.0,1,6,
+MELD Graph T1+T2-FLAIR,controls without a time,controls,97,,,,,,no MELD report PDF: 10; no MELD run on disk: 87
+CortSeer T2-FLAIR,time per case (interval between consecutive outputs),seconds,171,16.0,8.0,17.0,4.0,28.0,"171 cohort cases timed; first case of the run, incl. model loading, 25.0 s"
+CortSeer T1,time per case (interval between consecutive outputs),seconds,171,16.0,8.0,17.0,7.0,30.0,"171 cohort cases timed; first case of the run, incl. model loading, 28.0 s"
+CortSeer T1+T2-FLAIR,time per case (interval between consecutive outputs),seconds,171,22.0,19.0,23.0,4.0,35.0,"171 cohort cases timed; first case of the run, incl. model loading, 35.0 s"

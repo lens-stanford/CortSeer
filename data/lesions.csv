@@ -1,0 +1,269 @@
+case,lesion_id,lesion_key,dataset,lesion_group,lesion_subgroup,pathology_detail,diagnosis_basis,hemisphere,lobe,volume_ml
+Bonn_sub-00001,1,Bonn_sub-00001__L1,Bonn,FCD,FCD,,Radiological only,R,insula,3.022
+Bonn_sub-00003,1,Bonn_sub-00003__L1,Bonn,FCD,FCD,,Radiological only,R,parietal,10.064
+Bonn_sub-00004,1,Bonn_sub-00004__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,frontal,2.651
+Bonn_sub-00006,1,Bonn_sub-00006__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,L,frontal,7.2
+Bonn_sub-00010,1,Bonn_sub-00010__L1,Bonn,FCD,FCD,,Radiological only,R,occipital,16.511
+Bonn_sub-00014,1,Bonn_sub-00014__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,occipital,2.037
+Bonn_sub-00015,1,Bonn_sub-00015__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,frontal,3.258
+Bonn_sub-00016,1,Bonn_sub-00016__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,parietal,47.88
+Bonn_sub-00020,1,Bonn_sub-00020__L1,Bonn,FCD,FCD,,Radiological only,R,parietal,4.769
+Bonn_sub-00024,1,Bonn_sub-00024__L1,Bonn,FCD,FCD,,Radiological only,R,frontal,1.064
+Bonn_sub-00032,1,Bonn_sub-00032__L1,Bonn,Gliosis,Gliosis / non-neoplastic,,Radiological only,R,parietal,8.502
+Bonn_sub-00032,2,Bonn_sub-00032__L2,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,parietal,3.479
+Bonn_sub-00033,1,Bonn_sub-00033__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,parietal,0.751
+Bonn_sub-00034,1,Bonn_sub-00034__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,0.07
+Bonn_sub-00038,1,Bonn_sub-00038__L1,Bonn,FCD,FCD,,Radiological only,R,frontal,1.098
+Bonn_sub-00040,1,Bonn_sub-00040__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,occipital,10.347
+Bonn_sub-00043,1,Bonn_sub-00043__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,R,cingulate,4.591
+Bonn_sub-00044,1,Bonn_sub-00044__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,L,frontal,11.389
+Bonn_sub-00047,1,Bonn_sub-00047__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,L,parietal,5.147
+Bonn_sub-00048,1,Bonn_sub-00048__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,frontal,0.858
+Bonn_sub-00050,1,Bonn_sub-00050__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,1.762
+Bonn_sub-00055,1,Bonn_sub-00055__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,parietal,9.895
+Bonn_sub-00058,1,Bonn_sub-00058__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,frontal,19.442
+Bonn_sub-00059,1,Bonn_sub-00059__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,3.768
+Bonn_sub-00060,1,Bonn_sub-00060__L1,Bonn,FCD,FCD,,Radiological only,R,frontal,3.487
+Bonn_sub-00061,1,Bonn_sub-00061__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,parietal,2.375
+Bonn_sub-00062,1,Bonn_sub-00062__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,cingulate,1.999
+Bonn_sub-00063,1,Bonn_sub-00063__L1,Bonn,FCD,FCD,,Radiological only,R,occipital,58.565
+Bonn_sub-00064,1,Bonn_sub-00064__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,R,occipital,14.945
+Bonn_sub-00065,1,Bonn_sub-00065__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,1.177
+Bonn_sub-00066,1,Bonn_sub-00066__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,insula,2.863
+Bonn_sub-00068,1,Bonn_sub-00068__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,5.363
+Bonn_sub-00071,1,Bonn_sub-00071__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,L,frontal,5.886
+Bonn_sub-00072,1,Bonn_sub-00072__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,R,frontal,1.585
+Bonn_sub-00073,1,Bonn_sub-00073__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,parietal,2.655
+Bonn_sub-00076,1,Bonn_sub-00076__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,R,frontal,1.889
+Bonn_sub-00077,1,Bonn_sub-00077__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,parietal,5.102
+Bonn_sub-00077,2,Bonn_sub-00077__L2,Bonn,Encephalocele,Encephalocele,,Radiological only,R,occipital,0.322
+Bonn_sub-00078,1,Bonn_sub-00078__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,frontal,1.157
+Bonn_sub-00080,1,Bonn_sub-00080__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,0.897
+Bonn_sub-00081,1,Bonn_sub-00081__L1,Bonn,FCD,FCD,,Radiological only,R,frontal,3.522
+Bonn_sub-00083,1,Bonn_sub-00083__L1,Bonn,FCD,FCD,,Radiological only,R,frontal,0.731
+Bonn_sub-00087,1,Bonn_sub-00087__L1,Bonn,FCD,FCD,,Radiological only,R,parietal,1.651
+Bonn_sub-00089,1,Bonn_sub-00089__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,L,temporal,2.56
+Bonn_sub-00090,1,Bonn_sub-00090__L1,Bonn,FCD,FCD,,Radiological only,L,occipital,9.88
+Bonn_sub-00091,1,Bonn_sub-00091__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,L,frontal,2.408
+Bonn_sub-00092,1,Bonn_sub-00092__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,parietal,6.113
+Bonn_sub-00095,1,Bonn_sub-00095__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,1.767
+Bonn_sub-00097,1,Bonn_sub-00097__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,frontal,2.851
+Bonn_sub-00098,1,Bonn_sub-00098__L1,Bonn,FCD,FCD,,Radiological only,L,temporal,2.413
+Bonn_sub-00099,1,Bonn_sub-00099__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,L,parietal,3.985
+Bonn_sub-00101,1,Bonn_sub-00101__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,frontal,0.973
+Bonn_sub-00103,1,Bonn_sub-00103__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,3.716
+Bonn_sub-00105,1,Bonn_sub-00105__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,1.105
+Bonn_sub-00107,1,Bonn_sub-00107__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,R,frontal,1.413
+Bonn_sub-00108,1,Bonn_sub-00108__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,frontal,1.199
+Bonn_sub-00109,1,Bonn_sub-00109__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,frontal,1.269
+Bonn_sub-00115,1,Bonn_sub-00115__L1,Bonn,FCD,FCD,,Radiological only,L,parietal,5.087
+Bonn_sub-00116,1,Bonn_sub-00116__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,R,frontal,1.441
+Bonn_sub-00122,1,Bonn_sub-00122__L1,Bonn,FCD,FCD,,Radiological only,R,temporal,5.907
+Bonn_sub-00123,1,Bonn_sub-00123__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,parietal,5.179
+Bonn_sub-00125,1,Bonn_sub-00125__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,frontal,3.115
+Bonn_sub-00126,1,Bonn_sub-00126__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,frontal,2.188
+Bonn_sub-00128,1,Bonn_sub-00128__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,parietal,3.006
+Bonn_sub-00131,1,Bonn_sub-00131__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,frontal,4.02
+Bonn_sub-00132,1,Bonn_sub-00132__L1,Bonn,FCD,FCD,,Radiological only,R,frontal,2.793
+Bonn_sub-00133,1,Bonn_sub-00133__L1,Bonn,FCD,FCD,,Radiological only,R,temporal,16.561
+Bonn_sub-00134,1,Bonn_sub-00134__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,frontal,0.816
+Bonn_sub-00136,1,Bonn_sub-00136__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,L,frontal,3.345
+Bonn_sub-00138,1,Bonn_sub-00138__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,parietal,8.908
+Bonn_sub-00139,1,Bonn_sub-00139__L1,Bonn,FCD,FCD,,Radiological only,L,parietal,3.883
+Bonn_sub-00140,1,Bonn_sub-00140__L1,Bonn,FCD,FCD,FCD type IIa,Histopathology,L,frontal,2.281
+Bonn_sub-00141,1,Bonn_sub-00141__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,frontal,2.663
+Bonn_sub-00142,1,Bonn_sub-00142__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,8.082
+Bonn_sub-00144,1,Bonn_sub-00144__L1,Bonn,FCD,FCD,FCD type IIb,Histopathology,R,frontal,2.326
+Bonn_sub-00145,1,Bonn_sub-00145__L1,Bonn,FCD,FCD,,Radiological only,L,frontal,3.197
+Bonn_sub-00146,1,Bonn_sub-00146__L1,Bonn,FCD,FCD,,Radiological only,R,frontal,2.059
+IDEAS_FCD_116,1,IDEAS_FCD_116__L1,IDEAS,FCD,FCD,FCD type IIb,Histopathology,L,parietal,13.675
+IDEAS_FCD_172,1,IDEAS_FCD_172__L1,IDEAS,FCD,FCD,FCD type IIb,Histopathology,L,frontal,18.8241
+IDEAS_FCD_304,1,IDEAS_FCD_304__L1,IDEAS,FCD,FCD,FCD type IIb,Histopathology,L,frontal,7.8549
+IDEAS_FCD_383,1,IDEAS_FCD_383__L1,IDEAS,FCD,FCD,FCD type II,Histopathology,R,frontal,6.649
+IDEAS_FCD_411,1,IDEAS_FCD_411__L1,IDEAS,FCD,FCD,FCD type IIb,Histopathology,L,frontal,7.4225
+IDEAS_FCD_83,1,IDEAS_FCD_83__L1,IDEAS,FCD,FCD,FCD type IIb,Histopathology,R,cingulate,5.0582
+IDEAS_FCD_86,1,IDEAS_FCD_86__L1,IDEAS,FCD,FCD,FCD type IIb,Histopathology,R,frontal,5.6959
+IDEAS_subtle_119,1,IDEAS_subtle_119__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, low grade",Histopathology,R,temporal,2.2025
+IDEAS_subtle_122,1,IDEAS_subtle_122__L1,IDEAS,Meningioangiomatosis,Meningioangiomatosis,Meningioangiomatosis,Histopathology,R,temporal,11.352
+IDEAS_subtle_134,1,IDEAS_subtle_134__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, type not specified (IDEAS code DNT), WHO 1",Histopathology,L,temporal,1.7174
+IDEAS_subtle_141,1,IDEAS_subtle_141__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, WHO 1",Histopathology,L,temporal,12.99
+IDEAS_subtle_169,1,IDEAS_subtle_169__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"MVNT, WHO 1",Histopathology,L,frontal,6.601
+IDEAS_subtle_170,1,IDEAS_subtle_170__L1,IDEAS,Gliosis,Gliosis / non-neoplastic,Gliosis,Histopathology,R,frontal,2.008
+IDEAS_subtle_182,1,IDEAS_subtle_182__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, WHO 1",Histopathology,L,temporal,2.995
+IDEAS_subtle_192,1,IDEAS_subtle_192__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, type not specified (IDEAS code DNT), WHO 1",Histopathology,R,temporal,1.4557
+IDEAS_subtle_230,1,IDEAS_subtle_230__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, type not specified (IDEAS code DNT), WHO 1",Histopathology,L,temporal,6.2039
+IDEAS_subtle_234,1,IDEAS_subtle_234__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"PXA, WHO 2",Histopathology,L,insula,7.1256
+IDEAS_subtle_257,1,IDEAS_subtle_257__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"PXA, WHO 2",Histopathology,R,temporal,8.568
+IDEAS_subtle_306,1,IDEAS_subtle_306__L1,IDEAS,Gliosis,Gliosis / non-neoplastic,Gliosis,Histopathology,L,temporal,4.267
+IDEAS_subtle_312,1,IDEAS_subtle_312__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, WHO 1",Histopathology,L,temporal,5.4978
+IDEAS_subtle_335,1,IDEAS_subtle_335__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, type not specified (IDEAS code DNT), WHO 1",Histopathology,L,frontal,1.6348
+IDEAS_subtle_369,1,IDEAS_subtle_369__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, WHO 1",Histopathology,R,temporal,1.27
+IDEAS_subtle_395,1,IDEAS_subtle_395__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"MVNT, WHO 1",Histopathology,R,temporal,1.985
+IDEAS_subtle_414,1,IDEAS_subtle_414__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, type not specified (IDEAS code DNT), low grade",Histopathology,L,temporal,11.2118
+IDEAS_subtle_414,2,IDEAS_subtle_414__L2,IDEAS,Indeterminate,Unspecified subtle lesion,,Radiological only,L,insula,0.071
+IDEAS_subtle_424,1,IDEAS_subtle_424__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Ganglioglioma, WHO 1",Histopathology,L,temporal,8.5219
+IDEAS_subtle_431,1,IDEAS_subtle_431__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, WHO 1 + FCD type IIIb",Histopathology,L,temporal,0.928
+IDEAS_subtle_439,1,IDEAS_subtle_439__L1,IDEAS,Gliosis,Gliosis / non-neoplastic,Gliosis,Histopathology,L,insula,0.4361
+IDEAS_subtle_439,2,IDEAS_subtle_439__L2,IDEAS,Gliosis,Gliosis / non-neoplastic,Gliosis,Histopathology,L,temporal,0.2581
+IDEAS_subtle_439,3,IDEAS_subtle_439__L3,IDEAS,Gliosis,Gliosis / non-neoplastic,Gliosis,Histopathology,L,temporal,0.169
+IDEAS_subtle_44,1,IDEAS_subtle_44__L1,IDEAS,Encephalocele,Encephalocele,Encephalocele + mild MCD + scar,Histopathology,R,temporal,3.3476
+IDEAS_subtle_440,1,IDEAS_subtle_440__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Glioneuronal tumor, type not specified (IDEAS code DNT), WHO 1",Histopathology,R,parietal,14.1588
+IDEAS_subtle_443,1,IDEAS_subtle_443__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Ganglioglioma, WHO 1",Histopathology,R,temporal,8.706
+IDEAS_subtle_81,1,IDEAS_subtle_81__L1,IDEAS,Tumor,Glioneuronal / low-grade tumor,"Astrocytoma, low grade",Histopathology,L,frontal,1.288
+MR-RATE_subtle-00003,1,MR-RATE_subtle-00003__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,cingulate,3.8171
+MR-RATE_subtle-00005,1,MR-RATE_subtle-00005__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,parietal,1.3469
+MR-RATE_subtle-00007,1,MR-RATE_subtle-00007__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,frontal,2.396
+MR-RATE_subtle-00007,2,MR-RATE_subtle-00007__L2,MR-RATE,Gliosis,Gliosis / non-neoplastic,,Radiological only,R,frontal,1.2345
+MR-RATE_subtle-00012,1,MR-RATE_subtle-00012__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,occipital,0.979
+MR-RATE_subtle-00020,1,MR-RATE_subtle-00020__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,parietal,3.7496
+MR-RATE_subtle-00024,1,MR-RATE_subtle-00024__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,frontal,1.6633
+MR-RATE_subtle-00026,1,MR-RATE_subtle-00026__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,frontal,1.8619
+MR-RATE_subtle-00028,1,MR-RATE_subtle-00028__L1,MR-RATE,Gliosis,Gliosis / non-neoplastic,,Radiological only,R,frontal,6.5773
+MR-RATE_subtle-00028,2,MR-RATE_subtle-00028__L2,MR-RATE,Gliosis,Gliosis / non-neoplastic,,Radiological only,R,frontal,1.9868
+MR-RATE_subtle-00029,1,MR-RATE_subtle-00029__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,frontal,6.6047
+MR-RATE_subtle-00030,1,MR-RATE_subtle-00030__L1,MR-RATE,FCD,FCD,,Radiological only,L,temporal,14.9153
+MR-RATE_subtle-00032,1,MR-RATE_subtle-00032__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,frontal,2.897
+MR-RATE_subtle-00033,1,MR-RATE_subtle-00033__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,frontal,11.8006
+MR-RATE_subtle-00034,1,MR-RATE_subtle-00034__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,15.3249
+MR-RATE_subtle-00036,1,MR-RATE_subtle-00036__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,temporal,7.9556
+MR-RATE_subtle-00039,1,MR-RATE_subtle-00039__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,frontal,8.8825
+MR-RATE_subtle-00040,1,MR-RATE_subtle-00040__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,frontal,6.9666
+MR-RATE_subtle-00041,1,MR-RATE_subtle-00041__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,parietal,1.1443
+MR-RATE_subtle-00047,1,MR-RATE_subtle-00047__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,frontal,4.9354
+MR-RATE_subtle-00049,1,MR-RATE_subtle-00049__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,parietal,5.0885
+MR-RATE_subtle-00052,1,MR-RATE_subtle-00052__L1,MR-RATE,Tumor,Glioneuronal / low-grade tumor,,Radiological only,L,parietal,2.6291
+MR-RATE_subtle-00053,1,MR-RATE_subtle-00053__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,temporal,5.9273
+MR-RATE_subtle-00058,1,MR-RATE_subtle-00058__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,cingulate,1.2804
+MR-RATE_subtle-00062,1,MR-RATE_subtle-00062__L1,MR-RATE,Encephalocele,Encephalocele,,Radiological only,R,temporal,0.9306
+MR-RATE_subtle-00063,1,MR-RATE_subtle-00063__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,temporal,4.3829
+MR-RATE_subtle-00064,1,MR-RATE_subtle-00064__L1,MR-RATE,FCD,FCD,,Radiological only,L,frontal,6.7676
+MR-RATE_subtle-00064,2,MR-RATE_subtle-00064__L2,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,frontal,1.429
+MR-RATE_subtle-00070,1,MR-RATE_subtle-00070__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,frontal,2.5291
+MR-RATE_subtle-00071,1,MR-RATE_subtle-00071__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,frontal,2.4414
+MR-RATE_subtle-00076,1,MR-RATE_subtle-00076__L1,MR-RATE,FCD,FCD,,Radiological only,L,frontal,4.3257
+MR-RATE_subtle-00078,1,MR-RATE_subtle-00078__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,frontal,2.5
+MR-RATE_subtle-00079,1,MR-RATE_subtle-00079__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,2.4347
+MR-RATE_subtle-00081,1,MR-RATE_subtle-00081__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,parietal,5.3414
+MR-RATE_subtle-00083,1,MR-RATE_subtle-00083__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,frontal,3.046
+MR-RATE_subtle-00085,1,MR-RATE_subtle-00085__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,parietal,1.8288
+MR-RATE_subtle-00087,1,MR-RATE_subtle-00087__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,temporal,4.1594
+MR-RATE_subtle-00091,1,MR-RATE_subtle-00091__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,frontal,4.451
+MR-RATE_subtle-00097,1,MR-RATE_subtle-00097__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,temporal,5.0379
+MR-RATE_subtle-00098,1,MR-RATE_subtle-00098__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,2.4658
+MR-RATE_subtle-00104,1,MR-RATE_subtle-00104__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,frontal,0.5958
+MR-RATE_subtle-00108,1,MR-RATE_subtle-00108__L1,MR-RATE,Gliosis,Gliosis / non-neoplastic,,Radiological only,L,parietal,1.6319
+MR-RATE_subtle-00109,1,MR-RATE_subtle-00109__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,parietal,2.171
+MR-RATE_subtle-00111,1,MR-RATE_subtle-00111__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,occipital,2.2133
+MR-RATE_subtle-00117,1,MR-RATE_subtle-00117__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,occipital,1.3135
+MR-RATE_subtle-00123,1,MR-RATE_subtle-00123__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,parietal,3.8968
+MR-RATE_subtle-00127,1,MR-RATE_subtle-00127__L1,MR-RATE,FCD,FCD,,Radiological only,L,frontal,2.6958
+MR-RATE_subtle-00132,1,MR-RATE_subtle-00132__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,frontal,2.5043
+MR-RATE_subtle-00140,1,MR-RATE_subtle-00140__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,frontal,23.8327
+MR-RATE_subtle-00145,1,MR-RATE_subtle-00145__L1,MR-RATE,Encephalocele,Encephalocele,,Radiological only,L,temporal,2.2482
+MR-RATE_subtle-00149,1,MR-RATE_subtle-00149__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,temporal,8.9549
+MR-RATE_subtle-00150,1,MR-RATE_subtle-00150__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,frontal,4.4359
+MR-RATE_subtle-00152,1,MR-RATE_subtle-00152__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,frontal,4.7029
+MR-RATE_subtle-00155,1,MR-RATE_subtle-00155__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,temporal,18.1849
+MR-RATE_subtle-00157,1,MR-RATE_subtle-00157__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,temporal,2.6929
+MR-RATE_subtle-00165,1,MR-RATE_subtle-00165__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,temporal,14.9234
+MR-RATE_subtle-00167,1,MR-RATE_subtle-00167__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,temporal,5.4768
+MR-RATE_subtle-00169,1,MR-RATE_subtle-00169__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,parietal,22.6584
+MR-RATE_subtle-00170,1,MR-RATE_subtle-00170__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,insula,4.3135
+MR-RATE_subtle-00171,1,MR-RATE_subtle-00171__L1,MR-RATE,Encephalocele,Encephalocele,,Radiological only,L,occipital,0.6857
+MR-RATE_subtle-00173,1,MR-RATE_subtle-00173__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,3.8508
+MR-RATE_subtle-00174,1,MR-RATE_subtle-00174__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,frontal,2.9629
+MR-RATE_subtle-00175,1,MR-RATE_subtle-00175__L1,MR-RATE,Tumor,Glioneuronal / low-grade tumor,,Radiological only,L,parietal,0.7873
+MR-RATE_subtle-00176,1,MR-RATE_subtle-00176__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,12.2033
+MR-RATE_subtle-00180,1,MR-RATE_subtle-00180__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,frontal,6.7749
+MR-RATE_subtle-00181,1,MR-RATE_subtle-00181__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,7.7101
+MR-RATE_subtle-00185,1,MR-RATE_subtle-00185__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,parietal,0.226
+MR-RATE_subtle-00186,1,MR-RATE_subtle-00186__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,frontal,1.2462
+MR-RATE_subtle-00204,1,MR-RATE_subtle-00204__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,parietal,1.0147
+MR-RATE_subtle-00205,1,MR-RATE_subtle-00205__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,frontal,7.4845
+MR-RATE_subtle-00209,1,MR-RATE_subtle-00209__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,temporal,5.106
+MR-RATE_subtle-00211,1,MR-RATE_subtle-00211__L1,MR-RATE,FCD,FCD,,Radiological only,L,frontal,3.7079
+MR-RATE_subtle-00212,1,MR-RATE_subtle-00212__L1,MR-RATE,Encephalocele,Encephalocele,,Radiological only,L,occipital,0.8208
+MR-RATE_subtle-00214,1,MR-RATE_subtle-00214__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,temporal,10.2333
+MR-RATE_subtle-00220,1,MR-RATE_subtle-00220__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,frontal,2.8736
+MR-RATE_subtle-00225,1,MR-RATE_subtle-00225__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,frontal,9.1593
+MR-RATE_subtle-00228,1,MR-RATE_subtle-00228__L1,MR-RATE,FCD,FCD,,Radiological only,R,insula,12.842
+MR-RATE_subtle-00229,1,MR-RATE_subtle-00229__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,frontal,1.2761
+MR-RATE_subtle-00230,1,MR-RATE_subtle-00230__L1,MR-RATE,FCD,FCD,,Radiological only,L,parietal,1.5746
+MR-RATE_subtle-00231,1,MR-RATE_subtle-00231__L1,MR-RATE,FCD,FCD,,Radiological only,R,occipital,1.5842
+MR-RATE_subtle-00232,1,MR-RATE_subtle-00232__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,frontal,3.0459
+MR-RATE_subtle-00236,1,MR-RATE_subtle-00236__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,frontal,0.8498
+MR-RATE_subtle-00237,1,MR-RATE_subtle-00237__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,frontal,1.1387
+MR-RATE_subtle-00238,1,MR-RATE_subtle-00238__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,frontal,3.0465
+MR-RATE_subtle-00240,1,MR-RATE_subtle-00240__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,temporal,24.7309
+MR-RATE_subtle-00244,1,MR-RATE_subtle-00244__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,parietal,1.9718
+MR-RATE_subtle-00248,1,MR-RATE_subtle-00248__L1,MR-RATE,Encephalocele,Encephalocele,,Radiological only,L,frontal,2.518
+MR-RATE_subtle-00249,1,MR-RATE_subtle-00249__L1,MR-RATE,Encephalocele,Encephalocele,,Radiological only,R,temporal,1.4638
+MR-RATE_subtle-00253,1,MR-RATE_subtle-00253__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,temporal,3.8968
+MR-RATE_subtle-00255,1,MR-RATE_subtle-00255__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,frontal,41.292
+MR-RATE_subtle-00257,1,MR-RATE_subtle-00257__L1,MR-RATE,FCD,FCD,,Radiological only,L,parietal,4.4161
+MR-RATE_subtle-00260,1,MR-RATE_subtle-00260__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,frontal,3.1304
+MR-RATE_subtle-00263,1,MR-RATE_subtle-00263__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,occipital,4.2978
+MR-RATE_subtle-00266,1,MR-RATE_subtle-00266__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,3.4186
+MR-RATE_subtle-00269,1,MR-RATE_subtle-00269__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,occipital,12.8866
+MR-RATE_subtle-00274,1,MR-RATE_subtle-00274__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,frontal,1.9455
+MR-RATE_subtle-00275,1,MR-RATE_subtle-00275__L1,MR-RATE,FCD,FCD,,Radiological only,L,temporal,19.8803
+MR-RATE_subtle-00281,1,MR-RATE_subtle-00281__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,occipital,1.4433
+MR-RATE_subtle-00286,1,MR-RATE_subtle-00286__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,13.6081
+MR-RATE_subtle-00290,1,MR-RATE_subtle-00290__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,insula,3.4859
+MR-RATE_subtle-00293,1,MR-RATE_subtle-00293__L1,MR-RATE,FCD,FCD,,Radiological only,L,occipital,22.7695
+MR-RATE_subtle-00295,1,MR-RATE_subtle-00295__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,5.7725
+MR-RATE_subtle-00296,1,MR-RATE_subtle-00296__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,temporal,4.5025
+MR-RATE_subtle-00297,1,MR-RATE_subtle-00297__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,frontal,3.417
+MR-RATE_subtle-00301,1,MR-RATE_subtle-00301__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,parietal,4.9283
+MR-RATE_subtle-00302,1,MR-RATE_subtle-00302__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,3.1035
+MR-RATE_subtle-00315,1,MR-RATE_subtle-00315__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,frontal,2.5005
+MR-RATE_subtle-00315,2,MR-RATE_subtle-00315__L2,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,L,parietal,0.7816
+MR-RATE_subtle-00320,1,MR-RATE_subtle-00320__L1,MR-RATE,Encephalocele,Encephalocele,,Radiological only,R,frontal,1.545
+MR-RATE_subtle-00321,1,MR-RATE_subtle-00321__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,parietal,5.5959
+MR-RATE_subtle-00322,1,MR-RATE_subtle-00322__L1,MR-RATE,Tumor,Glioneuronal / low-grade tumor,,Radiological only,R,frontal,4.1314
+MR-RATE_subtle-00323,1,MR-RATE_subtle-00323__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,R,temporal,1.8673
+MR-RATE_subtle-00324,1,MR-RATE_subtle-00324__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,frontal,6.4131
+MR-RATE_subtle-00325,1,MR-RATE_subtle-00325__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,L,frontal,4.9327
+MR-RATE_subtle-00326,1,MR-RATE_subtle-00326__L1,MR-RATE,FCD,FCD,,Radiological only,L,frontal,5.5643
+MR-RATE_subtle-00329,1,MR-RATE_subtle-00329__L1,MR-RATE,FCD,FCD,,Radiological only,L,occipital,6.6173
+MR-RATE_subtle-00331,1,MR-RATE_subtle-00331__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,6.2119
+MR-RATE_subtle-00331,2,MR-RATE_subtle-00331__L2,MR-RATE,FCD,FCD,,Radiological only,L,frontal,2.3398
+MR-RATE_subtle-00332,1,MR-RATE_subtle-00332__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,temporal,9.7545
+MR-RATE_subtle-00337,1,MR-RATE_subtle-00337__L1,MR-RATE,Tumor,"Tumor, unspecified",,Radiological only,L,frontal,2.7124
+MR-RATE_subtle-00338,1,MR-RATE_subtle-00338__L1,MR-RATE,FCD,FCD,,Radiological only,R,frontal,3.9387
+MR-RATE_subtle-00344,1,MR-RATE_subtle-00344__L1,MR-RATE,Indeterminate,Indeterminate on imaging,,Radiological only,R,frontal,8.4435
+MR-RATE_subtle-00348,1,MR-RATE_subtle-00348__L1,MR-RATE,Gliosis,Gliosis / non-neoplastic,,Radiological only,L,occipital,2.9121
+MR-RATE_subtle-00350,1,MR-RATE_subtle-00350__L1,MR-RATE,Indeterminate,Unspecified subtle lesion,,Radiological only,R,occipital,1.699
+UCSF-PDGM-0091,1,UCSF-PDGM-0091__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,R,parietal,14.251
+UCSF-PDGM-0102,1,UCSF-PDGM-0102__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,L,frontal,13.373
+UCSF-PDGM-0149,1,UCSF-PDGM-0149__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,L,frontal,12.993
+UCSF-PDGM-0203,1,UCSF-PDGM-0203__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,R,cingulate,12.484
+UCSF-PDGM-0236,1,UCSF-PDGM-0236__L1,UCSF-PDGM,Tumor,Glioma,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",Histopathology,L,frontal,12.824
+UCSF-PDGM-0239,1,UCSF-PDGM-0239__L1,UCSF-PDGM,Tumor,Glioma,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",Histopathology,L,frontal,9.337
+UCSF-PDGM-0240,1,UCSF-PDGM-0240__L1,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-mutant",Histopathology,R,frontal,6.406
+UCSF-PDGM-0247,1,UCSF-PDGM-0247__L1,UCSF-PDGM,Tumor,Glioma,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",Histopathology,R,frontal,14.119
+UCSF-PDGM-0255,1,UCSF-PDGM-0255__L1,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-mutant",Histopathology,L,frontal,1.875
+UCSF-PDGM-0260,1,UCSF-PDGM-0260__L1,UCSF-PDGM,Tumor,Glioma,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",Histopathology,L,frontal,8.544
+UCSF-PDGM-0269,1,UCSF-PDGM-0269__L1,UCSF-PDGM,Tumor,Glioma,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",Histopathology,L,temporal,36.297
+UCSF-PDGM-0277,1,UCSF-PDGM-0277__L1,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-wildtype",Histopathology,L,frontal,5.937
+UCSF-PDGM-0304,1,UCSF-PDGM-0304__L1,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-mutant",Histopathology,L,parietal,10.372
+UCSF-PDGM-0305,1,UCSF-PDGM-0305__L1,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-mutant",Histopathology,L,frontal,10.056
+UCSF-PDGM-0307,1,UCSF-PDGM-0307__L1,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-mutant",Histopathology,R,frontal,15.227
+UCSF-PDGM-0312,1,UCSF-PDGM-0312__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,L,temporal,16.935
+UCSF-PDGM-0320,1,UCSF-PDGM-0320__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,L,temporal,10.246
+UCSF-PDGM-0320,2,UCSF-PDGM-0320__L2,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,L,temporal,0.233
+UCSF-PDGM-0341,1,UCSF-PDGM-0341__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,R,frontal,12.422
+UCSF-PDGM-0342,1,UCSF-PDGM-0342__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,L,temporal,4.979
+UCSF-PDGM-0342,2,UCSF-PDGM-0342__L2,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,L,temporal,2.416
+UCSF-PDGM-0342,3,UCSF-PDGM-0342__L3,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,L,occipital,1.067
+UCSF-PDGM-0345,1,UCSF-PDGM-0345__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,R,temporal,14.128
+UCSF-PDGM-0378,1,UCSF-PDGM-0378__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,R,frontal,2.475
+UCSF-PDGM-0388,1,UCSF-PDGM-0388__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,L,insula,8.752
+UCSF-PDGM-0443,1,UCSF-PDGM-0443__L1,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-wildtype",Histopathology,L,insula,16.257
+UCSF-PDGM-0443,2,UCSF-PDGM-0443__L2,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-wildtype",Histopathology,L,temporal,0.669
+UCSF-PDGM-0476,1,UCSF-PDGM-0476__L1,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-mutant",Histopathology,L,frontal,4.653
+UCSF-PDGM-0477,1,UCSF-PDGM-0477__L1,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-wildtype",Histopathology,L,insula,7.376
+UCSF-PDGM-0486,1,UCSF-PDGM-0486__L1,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-wildtype",Histopathology,L,insula,14.972
+UCSF-PDGM-0486,2,UCSF-PDGM-0486__L2,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-wildtype",Histopathology,L,parietal,2.894
+UCSF-PDGM-0486,3,UCSF-PDGM-0486__L3,UCSF-PDGM,Tumor,Glioma,"Astrocytoma, IDH-wildtype",Histopathology,R,frontal,2.188
+UCSF-PDGM-0495,1,UCSF-PDGM-0495__L1,UCSF-PDGM,Tumor,Glioma,"Glioblastoma, IDH-wildtype",Histopathology,L,cingulate,17.95

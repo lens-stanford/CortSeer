@@ -1,0 +1,38 @@
+characteristic,Patients,Controls
+Participants,300,289
+"Age, median (IQR), y",30 (22–43),28 (24–47)
+Pediatric,71–96 (24–32),15–63 (5–22)
+Female sex,147 (49),120 (42)
+Source dataset: Bonn,75 (25),85 (29)
+Source dataset: IDEAS,31 (10),68 (24)
+Source dataset: Institutional,48 (16),19 (7)
+Source dataset: LEMON,N/A,117 (40)
+Source dataset: MR-RATE,119 (40),N/A
+Source dataset: UCSF-PDGM,27 (9),N/A
+Control type: Healthy volunteer,N/A,270 (93)
+Control type: Clinical patient with normal MRI,N/A,19 (7)
+3-T field strength,267 (89),287 (99)
+Siemens,122 (41),202 (70)
+Philips,75 (25),0 (0)
+GE,103 (34),87 (30)
+3D T1-weighted imaging available,287 (96),289 (100)
+Surgical specimen available,116 (39),N/A
+Diagnostic histopathology,114 (38),N/A
+Two or more lesions,20 (7),N/A
+Lesions,324,N/A
+"Volume, median (IQR), mL",3.7 (1.9–7.4),N/A
+FCD,134 (41),N/A
+Tumor,91 (28),N/A
+Indeterminate,71 (22),N/A
+Gliosis,17 (5),N/A
+Encephalocele,10 (3),N/A
+Other malformation of cortical development,0 (0),N/A
+MOGHE,0 (0),N/A
+Meningioangiomatosis,1 (<1),N/A
+Left hemisphere,174 (54),N/A
+Frontal,158 (49),N/A
+Temporal,59 (18),N/A
+Parietal,56 (17),N/A
+Occipital,31 (10),N/A
+Insula,12 (4),N/A
+Cingulate,8 (2),N/A

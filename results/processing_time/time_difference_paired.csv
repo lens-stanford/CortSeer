@@ -1,0 +1,7 @@
+meld_input,cortseer_configuration,paired_controls,median_meld_hours,median_cortseer_seconds,median_difference_hours,ci95_low_hours,ci95_high_hours,median_ratio_meld_to_cortseer
+T1,T1,170,2.51,16.0,2.506,2.463,2.555,654.0
+T1,T1+T2-FLAIR,170,2.51,22.0,2.506,2.461,2.553,439.0
+T1,T2-FLAIR,170,2.51,16.0,2.507,2.461,2.554,712.0
+T1+T2-FLAIR,T1,74,2.642,8.0,2.64,2.587,2.726,1141.0
+T1+T2-FLAIR,T1+T2-FLAIR,74,2.642,29.0,2.639,2.589,2.719,371.0
+T1+T2-FLAIR,T2-FLAIR,74,2.642,8.0,2.64,2.589,2.726,1234.0

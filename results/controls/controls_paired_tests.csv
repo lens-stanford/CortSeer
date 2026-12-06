@@ -1,0 +1,9 @@
+comparison,n,cortseer_specific,meld_specific,specific_cortseer_only,specific_meld_only,p_exact_mcnemar,p_text
+CortSeer T2-FLAIR vs MELD Graph T1,172,155,103,61,9,1.284387352739778e-10,P < .001
+CortSeer T1 vs MELD Graph T1,172,162,103,66,7,3.845005957472025e-13,P < .001
+CortSeer T1+T2-FLAIR vs MELD Graph T1,172,156,103,61,8,3.243250603517968e-11,P < .001
+CortSeer union vs MELD Graph T1,172,146,103,57,14,2.6659171387086086e-07,P < .001
+CortSeer T2-FLAIR vs MELD Graph T1+T2-FLAIR,172,155,73,86,4,4.3245487100412455e-21,P < .001
+CortSeer T1 vs MELD Graph T1+T2-FLAIR,172,162,73,92,3,7.21844331423228e-24,P < .001
+CortSeer T1+T2-FLAIR vs MELD Graph T1+T2-FLAIR,172,156,73,89,6,4.697192490523779e-20,P < .001
+CortSeer union vs MELD Graph T1+T2-FLAIR,172,146,73,81,8,2.5248620379419315e-16,P < .001

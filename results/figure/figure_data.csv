@@ -1,0 +1,29 @@
+panel,panel_title,section,label,method,k,n,ci_low,ci_high,source
+A,Internal testing,,CortSeer (T2-FLAIR),CortSeer,271,300,87.0,93.3,Table 2
+A,Internal testing,,CortSeer (T1+T2-FLAIR),CortSeer,251,287,83.6,90.9,Table 2
+A,Internal testing,,CortSeer (T1),CortSeer,227,287,74.2,83.6,Table 2
+A,Internal testing,,CortSeer (Union),CortSeer,271,287,91.6,96.9,Table 2
+B,Focal cortical dysplasia only (internal),,CortSeer (T2-FLAIR),CortSeer,108,126,79.4,91.3,Table 4
+B,Focal cortical dysplasia only (internal),,CortSeer (T1+T2-FLAIR),CortSeer,105,126,77.0,89.7,Table 4
+B,Focal cortical dysplasia only (internal),,CortSeer (T1),CortSeer,99,126,71.4,85.7,Table 4
+B,Focal cortical dysplasia only (internal),,CortSeer (Union),CortSeer,117,126,88.1,96.8,Table 4
+B,Focal cortical dysplasia only (internal),,MELD Graph (T1+T2-FLAIR),MELD Graph,82,126,56.3,73.0,Table 4
+B,Focal cortical dysplasia only (internal),,MELD Graph (T1),MELD Graph,82,126,56.3,73.0,Table 4
+C,External testing,All lesions,CortSeer (T2-FLAIR),CortSeer,56,76,63.2,82.9,Table 3
+C,External testing,All lesions,CortSeer (T1+T2-FLAIR),CortSeer,53,70,64.3,85.7,Table 3
+C,External testing,All lesions,CortSeer (T1),CortSeer,44,70,51.4,74.3,Table 3
+C,External testing,All lesions,CortSeer (Union),CortSeer,57,70,71.4,90.0,Table 3
+C,External testing,Focal cortical dysplasia only,CortSeer (T2-FLAIR),CortSeer,24,32,59.4,90.6,Table 4
+C,External testing,Focal cortical dysplasia only,CortSeer (T1+T2-FLAIR),CortSeer,25,32,62.5,90.6,Table 4
+C,External testing,Focal cortical dysplasia only,CortSeer (T1),CortSeer,21,32,50.0,81.2,Table 4
+C,External testing,Focal cortical dysplasia only,MELD Graph (T1+T2-FLAIR),MELD Graph,18,32,40.6,71.9,Table 4
+C,External testing,Focal cortical dysplasia only,MELD Graph (T1),MELD Graph,18,32,40.6,71.9,Table 4
+D,Specificity in lesion-free controls,All controls (n = 289),CortSeer (T2-FLAIR),CortSeer,258,289,85.2,92.3,Table 2
+D,Specificity in lesion-free controls,All controls (n = 289),CortSeer (T1+T2-FLAIR),CortSeer,259,289,85.6,92.6,Table 2
+D,Specificity in lesion-free controls,All controls (n = 289),CortSeer (T1),CortSeer,273,289,91.2,96.6,Table 2
+D,Specificity in lesion-free controls,All controls (n = 289),CortSeer (Union),CortSeer,235,289,76.4,85.4,Table 2
+D,Specificity in lesion-free controls,Head-to-head controls (n = 172),CortSeer (T2-FLAIR),CortSeer,155,172,84.7,93.7,Table 4
+D,Specificity in lesion-free controls,Head-to-head controls (n = 172),CortSeer (T1+T2-FLAIR),CortSeer,156,172,85.4,94.2,Table 4
+D,Specificity in lesion-free controls,Head-to-head controls (n = 172),CortSeer (T1),CortSeer,162,172,89.6,96.8,Table 4
+D,Specificity in lesion-free controls,Head-to-head controls (n = 172),MELD Graph (T1+T2-FLAIR),MELD Graph,73,172,35.3,49.9,Table 4
+D,Specificity in lesion-free controls,Head-to-head controls (n = 172),MELD Graph (T1),MELD Graph,103,172,52.4,66.9,Table 4

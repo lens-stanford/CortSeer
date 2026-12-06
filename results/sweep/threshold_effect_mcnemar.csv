@@ -1,0 +1,5 @@
+model,n,detected_nofilter,detected_0p10,lost,gained,p_detection,clean_nofilter,clean_0p10,controls_cleaned,controls_worse,p_specificity
+T2-FLAIR,300,274,271,3,0,P = .25,235,258,23,0,P < .001
+T1,287,228,227,1,0,P > .99,264,273,9,0,P = .004
+T1+T2-FLAIR,287,257,251,6,0,P = .03,239,259,20,0,P < .001
+Union,287,274,271,3,0,P = .25,200,235,35,0,P < .001
